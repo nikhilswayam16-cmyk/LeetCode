@@ -1,0 +1,8 @@
+#include<iostream>
+#include<vector>
+#include<algorithm>
+int main()
+{
+long long target;
+vector<long long> v;
+
